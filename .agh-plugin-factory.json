@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-free-search-research-deepresearch",
+  "version": "0.1.0",
+  "canonicalId": "npm:dsh-free-search-research-deepresearch@0.1.0",
+  "originRepo": "DDDMUC/dsh-free-search",
+  "sourceDigest": "sha256:17dc8d035e0e6d41eaf875b2d92bfef825f9d08e7424813f59b077846e70233e",
+  "candidateDigest": "sha256:fafae0d94a51abf1d684100dac9b53973032c30dcb2153acce8465218c68772b",
+  "updatedAt": "2026-12-18T07:26:11.476Z"
+}

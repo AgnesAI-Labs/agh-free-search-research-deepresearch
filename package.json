@@ -1,0 +1,59 @@
+{
+  "name": "agh-free-search-research-deepresearch",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Deep research method for AGH: plans 3-6 non-overlapping sub-questions into a cited-report brief and normalizes the finished report into a deduplicated source list.",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "methods.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "free-search",
+    "deep-research",
+    "research",
+    "agent"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Deep Research Method",
+          "summary": "Turns a topic into a bounded deep-research brief and extracts the cited source list from the finished report.",
+          "description": "Registers two local, read-only tools (deep_research_plan, deep_research_sources) and bundles the deep-research method skill, so the host agent plans sub-questions, cross-checks claims, writes one cited Markdown report and returns a deduplicated source list.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "深度研究方法",
+              "summary": "把主题变成有界的深度研究提纲，并从完成的报告里提取引用来源列表。",
+              "description": "注册两个本地只读工具（deep_research_plan、deep_research_sources），并内置深度研究方法技能，让宿主代理拆分互不重叠的子问题、交叉核对事实、写出带行内引用的 Markdown 报告，并返回去重后的来源列表。"
+            },
+            "en": {
+              "displayName": "Deep Research Method",
+              "summary": "Turns a topic into a bounded deep-research brief and extracts the cited source list from the finished report.",
+              "description": "Registers two local, read-only tools (deep_research_plan, deep_research_sources) and bundles the deep-research method skill, so the host agent plans sub-questions, cross-checks claims, writes one cited Markdown report and returns a deduplicated source list."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
